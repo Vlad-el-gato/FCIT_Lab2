@@ -11,6 +11,10 @@ int main() {
 		result = a + b;
 		break;
 	case 2: // code
+<<<<<<< HEAD
+=======
+		result = a - b;
+>>>>>>> subtraction
 		break;
 	case 3: // code
 		break;
