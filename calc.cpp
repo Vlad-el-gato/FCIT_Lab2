@@ -1,4 +1,5 @@
 #include <iostream>
+#include <cmath>
 
 using namespace std;
 int main() {
@@ -19,6 +20,9 @@ int main() {
 	case 4: // code
 		result = (double) a / b;
 		break;
+	case 5:
+        result = pow(a, b);
+        break;
  }
  cout << "Результат = " << result;
 } 
