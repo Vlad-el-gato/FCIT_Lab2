@@ -12,11 +12,18 @@ int main() {
 		break;
 	case 2: // code
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 		result = a - b;
 >>>>>>> subtraction
 		break;
 	case 3: // code
+=======
+		result = a - b;
+		break;
+	case 3: // code
+		result = a * b;
+>>>>>>> multiplication
 		break;
 	case 4: // code
 		break;
