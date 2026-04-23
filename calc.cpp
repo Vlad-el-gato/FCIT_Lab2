@@ -17,10 +17,7 @@ int main() {
 		result = a * b;
 		break;
 	case 4: // code
-<<<<<<< HEAD
-=======
 		result = (double) a / b;
->>>>>>> division
 		break;
  }
  cout << "Результат = " << result;
